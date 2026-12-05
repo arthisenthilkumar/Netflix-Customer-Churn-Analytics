@@ -4,7 +4,7 @@ from pathlib import Path
 import pandas as pd
 import joblib
 
-from schemas import ChurnInput, BatchChurnInput
+from api.schemas import ChurnInput, BatchChurnInput
 
 # Initialize FastAPI
 app = FastAPI(
